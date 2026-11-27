@@ -4,8 +4,9 @@
 
 - **Estación:** Otoño (Octubre · Noviembre · Diciembre)
 - **Categoría:** Cuchara
+- **Calidad de sabor:** 10/10 (★ Top sabor y facilidad)
+- **Facilidad:** Muy fácil
 - **Tiempo total:** 45 min (15 min activos)
-- **Dificultad:** Muy fácil
 - **Raciones:** 4
 - **Ingredientes estrella:** Calabaza violín, Salvia fresca, Chalota, Pipas de calabaza
 
@@ -30,28 +31,28 @@ Hervir calabaza diluye su dulzor. Al asarla a 210 °C con chalotas y ajo en cami
 
 ### 1. Asa la calabaza hasta caramelizar (30 min)
 
-Precalienta el horno a 210 °C con calor arriba y abajo. Mezcla en una bandeja amplia la calabaza, las chalotas y los ajos en camisa con el aceite de oliva, sal generosa y pimienta. Extiende todo en una sola capa sin amontonar (si se amontona, se cuece al vapor en vez de dorarse). Hornea 28-30 minutos hasta que los bordes estén bien tostados y un cuchillo entre sin resistencia.
+Precalienta el horno a 210 °C con calor arriba y abajo. Mezcla en una bandeja amplia la calabaza, las chalotas y los ajos en camisa con el aceite de oliva, sal generosa y pimienta. Extiende todo en una sola capa sin amontonar. Hornea 28-30 minutos hasta que los bordes estén bien tostados y un cuchillo entre sin resistencia.
 
 > **Punto clave:** Busca bordes oscuros y caramelizados: ahí vive el 70 % del sabor.
 
 ### 2. Tritura en caliente hasta textura de terciopelo (3 min)
 
-Pasa la calabaza y las chalotas al vaso de la batidora. Aprieta los dientes de ajo asado desde la base para extraer su pulpa cremosa y añádela (descarta las pieles). Incorpora 600 ml de caldo caliente y tritura a máxima potencia 2 minutos completos hasta obtener una emulsión brillante y sin grumos. Ajusta el espesor con el resto del caldo.
+Pasa la calabaza y las chalotas al vaso de la batidora. Aprieta los dientes de ajo asado desde la base para extraer su pulpa cremosa y añádela. Incorpora 600 ml de caldo caliente y tritura a máxima potencia 2 minutos completos hasta obtener una emulsión brillante. Ajusta el espesor con el resto del caldo.
 
-> **Punto clave:** Añade ahora la cucharada de vinagre de sidra y rectifica de sal: notarás cómo el sabor se despierta al instante.
+> **Punto clave:** Añade ahora la cucharada de vinagre de sidra y rectifica de sal: el sabor se despierta al instante.
 
 ### 3. Prepara la mantequilla avellanada y la salvia crujiente (4 min)
 
-Derrite la mantequilla en un cazo pequeño de fondo claro a fuego medio. Primero espumará, luego sonará un chisporroteo y empezarán a aparecer motitas doradas en el fondo con un aroma inconfundible a avellana tostada (unos 3-4 minutos). Retira del fuego en ese preciso segundo, añade las hojas de salvia secas y las pipas: chisporrotearán 15 segundos y la salvia quedará crujiente como un cristal.
+Derrite la mantequilla en un cazo pequeño de fondo claro a fuego medio. Primero espumará, luego sonará un chisporroteo y aparecerán motitas doradas con aroma a avellana tostada (3-4 minutos). Retira del fuego en ese preciso segundo, añade las hojas de salvia secas y las pipas: chisporrotearán 15 segundos y la salvia quedará crujiente.
 
-> **Punto clave:** No te apartes del cazo: la mantequilla pasa de avellanada a quemada en 20 segundos.
+> **Punto clave:** No te apartes del cazo: pasa de avellanada a quemada en 20 segundos.
 
 ### 4. Emplata al momento
 
-Sirve la crema bien caliente en boles templados. Dibuja un hilo generoso de mantequilla avellanada por encima, reparte la salvia crujiente, las pipas tostadas, pimienta negra recién molida y unas escamas de sal.
+Sirve la crema bien caliente en boles templados. Dibuja un hilo generoso de mantequilla avellanada por encima, reparte la salvia crujiente, las pipas tostadas, pimienta negra y unas escamas de sal.
 
 ## Notas de cocina
 
-- **Truco del chef:** Si quieres una textura de restaurante con estrella, pasa la crema triturada por un colador fino o añade 30 g de mantequilla fría al final del triturado para emulsionar y dar brillo.
-- **Variante rápida:** Añade 1 cucharadita de miso blanco al triturar para una profundidad umami brutal sin perder el perfil otoñal.
-- **Maridaje ideal:** Un blanco con crianza sobre lías (Godello o Chardonnay sin exceso de madera) o una sidra natural seca.
+- **Truco del chef:** Añade 30 g de mantequilla fría al final del triturado para emulsionar y conseguir brillo de restaurante.
+- **Variante rápida:** Añade 1 cucharadita de miso blanco al triturar para una profundidad umami brutal.
+- **Maridaje ideal:** Un blanco con crianza sobre lías (Godello o Chardonnay) o una sidra natural seca.

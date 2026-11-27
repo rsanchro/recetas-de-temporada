@@ -34,20 +34,20 @@
           <p class="hero-kicker">Recetario de las cuatro estaciones</p>
           <h1 id="main-title">Cocina sencilla, producto en su punto y sabor sin atajos.</h1>
           <p class="hero-lead">
-            Dieciséis recetas esenciales de otoño, invierno, primavera y verano. Explicadas paso a paso con el porqué de cada gesto, cantidades escalables y temporizadores integrados.
+            Cuarenta recetas esenciales (diez por cada estación) seleccionadas por su máxima relación entre facilidad y calidad de sabor. Explicadas paso a paso con cantidades escalables y temporizadores integrados.
           </p>
         </div>
         <div class="hero-stats" aria-label="Resumen del recetario">
           <div class="stat">
-            <span class="stat-num">16</span>
+            <span class="stat-num">40</span>
             <span class="stat-label">Recetas clave</span>
           </div>
           <div class="stat">
-            <span class="stat-num">4</span>
-            <span class="stat-label">Estaciones</span>
+            <span class="stat-num">10</span>
+            <span class="stat-label">Por estación</span>
           </div>
           <div class="stat">
-            <span class="stat-num">15–50'</span>
+            <span class="stat-num">10–50'</span>
             <span class="stat-label">En tu cocina</span>
           </div>
         </div>
@@ -70,16 +70,36 @@
     </section>
 
     <section class="toolbar" aria-label="Buscar y filtrar recetas">
-      <div class="search-wrap">
-        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <input type="search" id="search-input" class="search-input" placeholder="Buscar por receta o ingrediente (ej. miso, limón, setas…)" autocomplete="off" />
-        <button type="button" id="search-clear" class="search-clear" hidden aria-label="Limpiar búsqueda">×</button>
+      <div class="toolbar-row">
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="search-input" class="search-input" placeholder="Buscar por receta o ingrediente (ej. miso, limón, setas…)" autocomplete="off" />
+          <button type="button" id="search-clear" class="search-clear" hidden aria-label="Limpiar búsqueda">×</button>
+        </div>
+
+        <div class="category-pills" id="category-pills" role="group" aria-label="Filtrar por tipo de plato"></div>
       </div>
 
-      <div class="category-pills" id="category-pills" role="group" aria-label="Filtrar por tipo de plato"></div>
+      <div class="toolbar-row toolbar-quality">
+        <div class="quality-filters" role="group" aria-label="Filtrar por facilidad y calidad de sabor">
+          <button type="button" class="quality-pill" id="filter-top-btn" aria-pressed="false">★ Top sabor y facilidad</button>
+          <button type="button" class="quality-pill" id="filter-easy-btn" aria-pressed="false">Solo muy fáciles</button>
+          <button type="button" class="quality-pill" id="filter-fast-btn" aria-pressed="false">Rápidas (≤ 25 min)</button>
+        </div>
+
+        <div class="sort-wrap">
+          <span class="results-count" id="results-count">40 recetas</span>
+          <label for="sort-select" class="sr-only">Ordenar recetas</label>
+          <select id="sort-select" class="sort-select">
+            <option value="top">Orden: Mejor sabor y facilidad</option>
+            <option value="sabor">Orden: Máximo sabor (10 → 9)</option>
+            <option value="rapidas">Orden: Más rápidas primero</option>
+          </select>
+        </div>
+      </div>
     </section>
 
     <section aria-label="Listado de recetas">

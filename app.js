@@ -8,6 +8,10 @@ const state = {
   categoria: 'Todas',
   busqueda: '',
   soloFavoritas: false,
+  soloTop: false,
+  soloMuyFaciles: false,
+  soloRapidas: false,
+  orden: 'top',
   favoritas: loadFavoritas(),
   recetaActiva: null,
   racionesActuales: 4
@@ -28,6 +32,11 @@ const dom = {
   categoryPills: document.getElementById('category-pills'),
   searchInput: document.getElementById('search-input'),
   searchClear: document.getElementById('search-clear'),
+  filterTopBtn: document.getElementById('filter-top-btn'),
+  filterEasyBtn: document.getElementById('filter-easy-btn'),
+  filterFastBtn: document.getElementById('filter-fast-btn'),
+  sortSelect: document.getElementById('sort-select'),
+  resultsCount: document.getElementById('results-count'),
   favFilterBtn: document.getElementById('fav-filter-btn'),
   favCount: document.getElementById('fav-count'),
   recipesGrid: document.getElementById('recipes-grid'),
@@ -100,6 +109,15 @@ function formatCantidad(cantidadBase, racionesBase, racionesActuales) {
   return String(Math.max(0.25, Math.round(val * 10) / 10)).replace('.', ',');
 }
 
+// Índice combinado de calidad de sabor y facilidad para ordenar
+function qualityScore(r) {
+  const saborScore = (r.sabor || 9) * 10;
+  const easeBonus = r.dificultad === 'Muy fácil' ? 6 : 0;
+  const topBonus = r.imprescindible ? 8 : 0;
+  const speedBonus = Math.max(0, 45 - r.tiempo) * 0.1;
+  return saborScore + easeBonus + topBonus + speedBonus;
+}
+
 function renderSeasonNav() {
   const items = [
     { id: 'todas', nombre: 'Todas las estaciones', count: RECETAS.length },
@@ -148,7 +166,6 @@ function renderSeasonBanner() {
 
   dom.seasonBannerDespensa.querySelectorAll('.despensa-chip').forEach((chip) => {
     chip.addEventListener('click', () => {
-      // Usa la primera palabra clave relevante para buscar
       const keyword = chip.dataset.ing.split(' ')[0];
       state.busqueda = keyword;
       dom.searchInput.value = keyword;
@@ -176,12 +193,22 @@ function renderCategories() {
   });
 }
 
+function syncQualityButtons() {
+  dom.filterTopBtn.setAttribute('aria-pressed', String(state.soloTop));
+  dom.filterEasyBtn.setAttribute('aria-pressed', String(state.soloMuyFaciles));
+  dom.filterFastBtn.setAttribute('aria-pressed', String(state.soloRapidas));
+  dom.sortSelect.value = state.orden;
+}
+
 function getFilteredRecipes() {
   const q = normalizeText(state.busqueda.trim());
-  return RECETAS.filter((r) => {
+  const filtered = RECETAS.filter((r) => {
     if (state.estacion !== 'todas' && r.estacion !== state.estacion) return false;
     if (state.categoria !== 'Todas' && r.categoria !== state.categoria) return false;
     if (state.soloFavoritas && !state.favoritas.has(r.id)) return false;
+    if (state.soloTop && !r.imprescindible) return false;
+    if (state.soloMuyFaciles && r.dificultad !== 'Muy fácil') return false;
+    if (state.soloRapidas && r.tiempo > 25) return false;
     if (q) {
       const searchable = normalizeText(
         [
@@ -197,12 +224,25 @@ function getFilteredRecipes() {
     }
     return true;
   });
+
+  return filtered.sort((a, b) => {
+    if (state.orden === 'sabor') {
+      return (b.sabor || 9) - (a.sabor || 9) || a.tiempo - b.tiempo;
+    }
+    if (state.orden === 'rapidas') {
+      return a.tiempo - b.tiempo || (b.sabor || 9) - (a.sabor || 9);
+    }
+    // 'top': mejor relación sabor y facilidad
+    return qualityScore(b) - qualityScore(a);
+  });
 }
 
 function renderRecipes() {
   const lista = getFilteredRecipes();
   dom.favCount.textContent = String(state.favoritas.size);
   dom.favFilterBtn.setAttribute('aria-pressed', String(state.soloFavoritas));
+  dom.resultsCount.textContent = `${lista.length} ${lista.length === 1 ? 'receta' : 'recetas'}`;
+  syncQualityButtons();
 
   if (lista.length === 0) {
     dom.recipesGrid.innerHTML = '';
@@ -215,6 +255,7 @@ function renderRecipes() {
     .map((r) => {
       const est = ESTACIONES[r.estacion];
       const isFav = state.favoritas.has(r.id);
+      const saborTxt = String(r.sabor || 9).replace('.', ',');
       return `
         <article class="recipe-card" data-id="${r.id}" style="--card-accent:${est.acento}; --card-soft:${est.fondoSuave};" tabindex="0" role="button" aria-label="Abrir receta: ${r.titulo}">
           <div>
@@ -222,6 +263,8 @@ function renderRecipes() {
               <div class="card-badges">
                 <span class="season-tag">${est.nombre}</span>
                 <span class="category-tag">${r.categoria}</span>
+                <span class="sabor-badge" title="Calidad de sabor">Sabor ${saborTxt}/10</span>
+                ${r.imprescindible ? '<span class="top-badge" title="Top sabor y facilidad">★ Top</span>' : ''}
               </div>
               <button type="button" class="card-fav-btn ${isFav ? 'is-fav' : ''}" data-fav-id="${r.id}" aria-label="${isFav ? 'Quitar de favoritas' : 'Guardar en favoritas'}" aria-pressed="${isFav}">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
@@ -250,7 +293,6 @@ function renderRecipes() {
     })
     .join('');
 
-  // Eventos de tarjetas
   dom.recipesGrid.querySelectorAll('.recipe-card').forEach((card) => {
     const open = () => openRecipe(card.dataset.id);
     card.addEventListener('click', (e) => {
@@ -381,16 +423,18 @@ function renderIngredientsHTML(receta) {
 function renderModalContent() {
   const r = state.recetaActiva;
   const est = ESTACIONES[r.estacion];
+  const saborTxt = String(r.sabor || 9).replace('.', ',');
 
   dom.modalContent.innerHTML = `
     <header class="modal-header">
-      <p class="modal-kicker">${est.nombre} · ${r.categoria}</p>
+      <p class="modal-kicker">${est.nombre} · ${r.categoria}${r.imprescindible ? ' · ★ Top sabor y facilidad' : ''}</p>
       <h2 id="modal-title">${r.titulo}</h2>
       <p class="modal-sub">${r.subtitulo}</p>
       <div class="modal-specs">
+        <span><strong>Calidad de sabor:</strong> ${saborTxt}/10</span>
+        <span><strong>Facilidad:</strong> ${r.dificultad}</span>
         <span><strong>Tiempo total:</strong> ${r.tiempo} min</span>
         <span><strong>Frente al fuego:</strong> ${r.tiempoActivo} min</span>
-        <span><strong>Dificultad:</strong> ${r.dificultad}</span>
       </div>
     </header>
 
@@ -458,7 +502,6 @@ function renderModalContent() {
     </section>
   `;
 
-  // Escalador de raciones
   const minusBtn = document.getElementById('servings-minus');
   const plusBtn = document.getElementById('servings-plus');
   const updateServings = (delta) => {
@@ -471,14 +514,12 @@ function renderModalContent() {
   minusBtn.addEventListener('click', () => updateServings(-1));
   plusBtn.addEventListener('click', () => updateServings(1));
 
-  // Temporizadores por paso
   dom.modalContent.querySelectorAll('.timer-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       const idx = btn.dataset.stepIdx;
       const mins = Number(btn.dataset.minutes);
 
       if (activeTimers.has(idx)) {
-        // Detener y reiniciar
         clearInterval(activeTimers.get(idx).intervalId);
         activeTimers.delete(idx);
         btn.classList.remove('running', 'done');
@@ -537,6 +578,26 @@ dom.searchClear.addEventListener('click', () => {
   dom.searchInput.focus();
 });
 
+dom.filterTopBtn.addEventListener('click', () => {
+  state.soloTop = !state.soloTop;
+  renderRecipes();
+});
+
+dom.filterEasyBtn.addEventListener('click', () => {
+  state.soloMuyFaciles = !state.soloMuyFaciles;
+  renderRecipes();
+});
+
+dom.filterFastBtn.addEventListener('click', () => {
+  state.soloRapidas = !state.soloRapidas;
+  renderRecipes();
+});
+
+dom.sortSelect.addEventListener('change', (e) => {
+  state.orden = e.target.value;
+  renderRecipes();
+});
+
 dom.favFilterBtn.addEventListener('click', () => {
   state.soloFavoritas = !state.soloFavoritas;
   renderRecipes();
@@ -547,6 +608,10 @@ dom.resetFiltersBtn.addEventListener('click', () => {
   state.categoria = 'Todas';
   state.busqueda = '';
   state.soloFavoritas = false;
+  state.soloTop = false;
+  state.soloMuyFaciles = false;
+  state.soloRapidas = false;
+  state.orden = 'top';
   dom.searchInput.value = '';
   dom.searchClear.hidden = true;
   document.body.dataset.season = 'todas';
@@ -567,5 +632,4 @@ dom.modalFavBtn.addEventListener('click', () => {
 
 dom.modalPrintBtn.addEventListener('click', () => window.print());
 
-// Inicializar
 renderAll();

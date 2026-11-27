@@ -4,48 +4,47 @@
 
 - **Estación:** Verano (Julio · Agosto · Septiembre)
 - **Categoría:** Postre
+- **Calidad de sabor:** 9.5/10 (★ Top sabor y facilidad)
+- **Facilidad:** Muy fácil
 - **Tiempo total:** 15 min (10 min activos)
-- **Dificultad:** Muy fácil
 - **Raciones:** 4
-- **Ingredientes estrella:** Melocotón maduro pero firme, Tomillo fresco, Limón, Helado de nata o vainilla
+- **Ingredientes estrella:** Melocotón firme, Tomillo fresco, Limón, Helado de nata
 
 ## Por qué funciona esta receta
 
-El calor directo carameliza los azúcares naturales del melocotón en apenas 3 minutos. Desglasar la sartén con mantequilla, miel, tomillo fresco y unas gotas de limón crea una salsa tibia de caramelo salado que se funde parcialmente con el helado frío.
+El calor directo carameliza los azúcares del melocotón en 3 minutos; desglasar con mantequilla, miel, tomillo y limón crea un caramelo salado tibio perfecto contra el helado frío.
 
 ## Ingredientes
 
-- [ ] 4 ud de melocotones maduros pero firmes _(partidos por la mitad y deshuesados (con piel))_
+- [ ] 4 ud de melocotones maduros pero firmes, por la mitad con piel
 - [ ] 30 g de mantequilla sin sal
 - [ ] 2 cdas de azúcar moreno o miel
-- [ ] 4 ramitas de tomillo fresco (o albahaca)
+- [ ] 4 ramitas de tomillo fresco
 - [ ] 1 cda de zumo de limón fresco
-- [ ] 4 bolas de helado artesano de nata, vainilla o yogur
-- [ ] 30 g de almendras laminadas tostadas o galleta desmenuzada
-- [ ] Un pellizco de sal en escamas
+- [ ] 4 bolas de helado de nata, vainilla o yogur
+- [ ] 30 g de almendras laminadas tostadas
+- [ ] Pellizco de sal en escamas
 
 ## Elaboración paso a paso
 
-### 1. Carameliza el corte del melocotón (4 min)
+### 1. Carameliza el corte (4 min)
 
-Calienta una sartén amplia a fuego medio-alto con la mitad de la mantequilla. Coloca las mitades de melocotón con el corte hacia abajo sin moverlas durante 3-4 minutos hasta que estén bien doradas y ligeramente tiernas.
+Marca las mitades boca abajo en sartén caliente con media mantequilla 3-4 minutos sin mover hasta dorar.
 
-> **Punto clave:** Usa melocotones que cedan un poco al tacto pero no estén blandos, o se desharán en la sartén.
+### 2. Caramelo de tomillo (2 min)
 
-### 2. Crea el caramelo de tomillo en la misma sartén (2 min)
-
-Da la vuelta a los melocotones, baja el fuego a medio y añade el resto de la mantequilla, el azúcar moreno (o miel), las ramitas de tomillo y una pizca de sal en escamas. Deja burbujear 2 minutos bañando los melocotones con una cuchara.
+Voltea, baja a fuego medio y añade el resto de mantequilla, azúcar moreno, tomillo y sal en escamas. Baña con cuchara 2 minutos.
 
 ### 3. Desglasa con limón (1 min)
 
-Aparta del fuego y añade la cucharada de zumo de limón fresco (o un chorrito de ron añejo / brandy si quieres versión adulta). Mueve la sartén para ligar la salsa brillante.
+Aparta del fuego y añade el zumo de limón para ligar la salsa.
 
 ### 4. Sirve de inmediato
 
-Coloca dos mitades tibias por plato, pon una bola de helado bien frío en el hueco del hueso, baña con el caramelo de tomillo caliente y termina con almendras tostadas y hojas frescas de tomillo.
+Coloca dos mitades tibias por plato con helado en el hueco, caramelo caliente y almendras tostadas.
 
 ## Notas de cocina
 
-- **Truco del chef:** No peles los melocotones: la piel mantiene intacta la forma de la mitad al asarse y aporta un toque de color rubí precioso.
-- **Variante rápida:** Funciona exactamente igual con nectarinas, paraguayos o albaricoques grandes de principios de verano.
-- **Maridaje ideal:** Un vino espumoso demi-sec bien frío o un chupito de limoncello helado.
+- **Truco del chef:** No peles los melocotones: la piel mantiene la forma y da color rubí.
+- **Variante rápida:** Funciona igual con nectarinas, paraguayos o albaricoques.
+- **Maridaje ideal:** Espumoso demi-sec bien frío o limoncello helado.

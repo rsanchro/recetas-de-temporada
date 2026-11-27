@@ -4,14 +4,15 @@
 
 - **Estación:** Otoño (Octubre · Noviembre · Diciembre)
 - **Categoría:** Postre
+- **Calidad de sabor:** 9.5/10 (★ Top sabor y facilidad)
+- **Facilidad:** Muy fácil
 - **Tiempo total:** 20 min (8 min activos)
-- **Dificultad:** Muy fácil
 - **Raciones:** 4
 - **Ingredientes estrella:** Higos frescos maduros, Romero fresco, Miel cruda, Naranja
 
 ## Por qué funciona esta receta
 
-El calor del horno transforma el interior del higo en una confitura tibia natural en apenas 12 minutos. El mascarpone sin azúcar (o apenas endulzado) y las escamas de sal cortan el dulzor de la miel y resaltan el perfume resinoso del romero.
+El calor del horno transforma el interior del higo en una confitura tibia natural en 12 minutos. El mascarpone sin azúcar y las escamas de sal cortan el dulzor de la miel y resaltan el perfume del romero.
 
 ## Ingredientes
 
@@ -29,24 +30,24 @@ El calor del horno transforma el interior del higo en una confitura tibia natura
 
 ### 1. Corta los higos en flor (4 min)
 
-Precalienta el horno a 200 °C. Lava y seca los higos con cuidado. Haz un corte en cruz desde la punta hasta dos tercios de su altura sin llegar a separarlos del todo, y presiona suavemente la base para que se abran como una flor.
+Precalienta el horno a 200 °C. Haz un corte en cruz desde la punta hasta dos tercios de su altura sin separarlos del todo, y presiona la base para abrirlos.
 
 ### 2. Asa con miel, romero y mantequilla (13 min)
 
-Coloca los higos muy juntos en una fuente pequeña de horno (así sus jugos no se queman). Reparte encima un trocito diminuto de mantequilla, riega con la miel y coloca las ramitas de romero entre ellos. Hornea 12-14 minutos hasta que burbujeen y los bordes se doren ligeramente.
+Colócalos juntos en una fuente pequeña ajustada, pon trocitos de mantequilla encima, riega con miel y coloca el romero entre ellos. Hornea 12-14 minutos hasta que burbujeen.
 
-> **Punto clave:** Si la fuente es demasiado grande, la miel se extiende y se quema. Úsala ajustada.
+> **Punto clave:** Usa una fuente ajustada para que la miel no se extienda ni se queme.
 
 ### 3. Aligera el mascarpone (2 min)
 
-Mientras se asan, bate con varillas a mano el mascarpone frío con la nata (o yogur) y la mitad de la ralladura de naranja durante 1 minuto hasta que quede aireado y suave.
+Bate el mascarpone frío con la nata y la mitad de la ralladura de naranja 1 minuto hasta que quede aireado.
 
 ### 4. Sirve tibio contra frío
 
-Extiende una nube de mascarpone en platos individuales, coloca 3 higos tibios encima, riega con el almíbar caliente de la fuente, espolvorea los pistachos, el resto de ralladura de naranja y un pellizco minúsculo de sal en escamas.
+Sirve una nube de mascarpone, 3 higos tibios, el almíbar caliente, pistachos, el resto de ralladura y un pellizco de sal en escamas.
 
 ## Notas de cocina
 
-- **Truco del chef:** Un chorrito de Pedro Ximénez o vinagre balsámico envejecido en la fuente justo al salir del horno multiplica la complejidad aromática.
-- **Variante rápida:** A finales de otoño, cuando ya no hay higos, esta misma receta funciona de maravilla con peras conferencia cortadas por la mitad.
-- **Maridaje ideal:** Vino dulce de Moscatel joven o un té negro Earl Grey recién hecho.
+- **Truco del chef:** Un chorrito de Pedro Ximénez o balsámico envejecido justo al salir del horno multiplica la complejidad.
+- **Variante rápida:** A finales de otoño funciona igual de bien con peras conferencia cortadas por la mitad.
+- **Maridaje ideal:** Vino dulce de Moscatel joven o té negro Earl Grey.

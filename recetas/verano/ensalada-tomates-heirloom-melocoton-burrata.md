@@ -4,48 +4,49 @@
 
 - **Estación:** Verano (Julio · Agosto · Septiembre)
 - **Categoría:** Entrante
+- **Calidad de sabor:** 10/10 (★ Top sabor y facilidad)
+- **Facilidad:** Muy fácil
 - **Tiempo total:** 15 min (10 min activos)
-- **Dificultad:** Muy fácil
 - **Raciones:** 4
-- **Ingredientes estrella:** Tomates heirloom / de huerta, Melocotón de viña, Burrata fresca, Albahaca
+- **Ingredientes estrella:** Tomates de huerta, Melocotón de viña, Burrata fresca, Albahaca
 
 ## Por qué funciona esta receta
 
-Salar los tomates cortados en un colador 10 minutos antes extrae su exceso de agua (concentrando su pulpa) y nos regala un jugo aromático de tomate con el que montamos la vinagreta. Al mezclarlo con melocotón dulce, burrata cremosa y un toque sutil de guindilla, el equilibrio es perfecto.
+Salar los tomates en un colador 10 minutos concentra su pulpa y regala un agua de tomate aromática con la que montamos la vinagreta más sabrosa del verano.
 
 ## Ingredientes
 
-- [ ] 700 g de tomates de temporada variados (rosa, raff, corazón de buey, cherry) _(a temperatura ambiente)_
-- [ ] 2 ud de melocotones de viña o nectarinas maduras _(en gajos)_
-- [ ] 2 ud de burratas frescas (de 125 g cada una) _(sacadas de la nevera 20 min antes)_
-- [ ] 5 cdas de aceite de oliva virgen extra frutado
-- [ ] 1 cda de vinagre de vino blanco o de Jerez suave
-- [ ] 0.5 cdta de copos de guindilla suave (o pimienta de Espelette)
-- [ ] 2 cdas de piñones o pistachos ligeramente tostados
-- [ ] Hojas grandes de albahaca fresca, sal en escamas y pimienta negra
+- [ ] 700 g de tomates de temporada variados a temperatura ambiente
+- [ ] 2 ud de melocotones de viña maduros en gajos
+- [ ] 2 ud de burratas frescas (sacadas 20 min antes)
+- [ ] 5 cdas de AOVE frutado
+- [ ] 1 cda de vinagre de vino blanco o Jerez suave
+- [ ] 0.5 cdta de copos de guindilla suave
+- [ ] 2 cdas de piñones o pistachos tostados
+- [ ] Albahaca fresca, sal en escamas y pimienta negra
 
 ## Elaboración paso a paso
 
-### 1. El truco del colador con los tomates (10 min)
+### 1. El truco del colador (10 min)
 
-Corta los tomates en gajos irregulares y gruesos (los cherry por la mitad). Ponlos en un colador sobre un bol, espolvorea con una pizca generosa de sal y déjalos reposar 10 minutos. Recogerás 2-3 cucharadas de un agua de tomate llena de sabor.
+Corta los tomates en gajos gruesos, ponlos en un colador sobre un bol con sal y reposa 10 minutos para recoger su jugo.
 
-> **Punto clave:** Nunca metas los tomates de verano en la nevera: el frío destruye las moléculas aromáticas que les dan sabor.
+> **Punto clave:** Nunca guardes tomates de verano en la nevera: el frío destruye su aroma.
 
-### 2. Monta la vinagreta con el agua de tomate (2 min)
+### 2. Vinagreta de agua de tomate (2 min)
 
-Bate en el bol el agua de tomate recogida con el vinagre, los copos de guindilla y el aceite de oliva virgen extra hasta emulsionar ligeramente.
+Bate el jugo recogido con vinagre, guindilla y AOVE.
 
-### 3. Monta la fuente y rompe la burrata (2 min)
+### 3. Monta y rompe la burrata (2 min)
 
-Distribuye los tomates y los gajos de melocotón en una fuente amplia y llana (nunca en bol hondo, para que no se aplasten). Coloca las burratas y rómpelas suavemente con las manos para que asome su corazón cremoso.
+Distribuye tomates y melocotón en fuente llana y rompe las burratas con las manos encima.
 
 ### 4. Aliña al instante
 
-Riega con la vinagreta de tomate, reparte los piñones tostados, hojas de albahaca rasgadas a mano, sal en escamas sobre la burrata y pimienta negra recién molida. Sirve con buen pan de hogaza para mojar.
+Riega con la vinagreta, reparte piñones, albahaca rasgada a mano, sal en escamas y pimienta.
 
 ## Notas de cocina
 
-- **Truco del chef:** Rasga la albahaca con los dedos en lugar de cortarla con cuchillo para evitar que se ennegrezca y liberar más aroma.
-- **Variante rápida:** Si te apetece un toque ahumado, marca los gajos de melocotón 1 minuto en la plancha antes de añadirlos.
-- **Maridaje ideal:** Un rosado provenzal muy pálido y seco o un blanco joven de Rueda.
+- **Truco del chef:** Rasga la albahaca con los dedos en lugar de cortarla con cuchillo para evitar que se ennegrezca.
+- **Variante rápida:** Marca los gajos de melocotón 1 minuto en la plancha para un toque ahumado.
+- **Maridaje ideal:** Rosado provenzal seco o blanco joven de Rueda.
