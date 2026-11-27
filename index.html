@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>De Temporada — Recetario de cocina sabrosa y sencilla por estaciones</title>
+  <meta name="description" content="Recetas de cocina muy sabrosas, sencillas y explicadas con rigor culinario usando ingredientes de temporada de otoño, invierno, primavera y verano." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-season="todas">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" id="brand-home">
+        <span class="brand-title">De Temporada</span>
+        <span class="brand-tag">Cocina de mercado</span>
+      </a>
+      <div class="header-actions">
+        <button type="button" class="fav-toggle-btn" id="fav-filter-btn" aria-pressed="false">
+          <span aria-hidden="true">♥</span>
+          <span>Mis favoritas</span>
+          <span class="fav-count" id="fav-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio" class="container">
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-kicker">Recetario de las cuatro estaciones</p>
+          <h1 id="main-title">Cocina sencilla, producto en su punto y sabor sin atajos.</h1>
+          <p class="hero-lead">
+            Dieciséis recetas esenciales de otoño, invierno, primavera y verano. Explicadas paso a paso con el porqué de cada gesto, cantidades escalables y temporizadores integrados.
+          </p>
+        </div>
+        <div class="hero-stats" aria-label="Resumen del recetario">
+          <div class="stat">
+            <span class="stat-num">16</span>
+            <span class="stat-label">Recetas clave</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Estaciones</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">15–50'</span>
+            <span class="stat-label">En tu cocina</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="season-nav" id="season-nav" aria-label="Filtrar por estación"></nav>
+
+    <section class="season-banner" id="season-banner" hidden aria-live="polite">
+      <div class="season-banner-media">
+        <img id="season-banner-img" src="" alt="" />
+      </div>
+      <div class="season-banner-body">
+        <p class="season-months" id="season-banner-months"></p>
+        <h2 id="season-banner-title"></h2>
+        <p class="season-lema" id="season-banner-lema"></p>
+        <p class="despensa-label">En su mejor momento (pulsa para filtrar)</p>
+        <div class="despensa-list" id="season-banner-despensa"></div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Buscar y filtrar recetas">
+      <div class="search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="search" id="search-input" class="search-input" placeholder="Buscar por receta o ingrediente (ej. miso, limón, setas…)" autocomplete="off" />
+        <button type="button" id="search-clear" class="search-clear" hidden aria-label="Limpiar búsqueda">×</button>
+      </div>
+
+      <div class="category-pills" id="category-pills" role="group" aria-label="Filtrar por tipo de plato"></div>
+    </section>
+
+    <section aria-label="Listado de recetas">
+      <div class="recipes-grid" id="recipes-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <h3>No hay recetas que coincidan con ese filtro</h3>
+        <p>Prueba a limpiar la búsqueda o cambiar de estación para ver todo el recetario.</p>
+        <button type="button" class="reset-btn" id="reset-filters-btn">Ver todas las recetas</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>De Temporada</strong> — Recetario doméstico de mercado</span>
+      <span>Compra lo que abunda en tu estación: cuesta menos y sabe al doble.</span>
+    </div>
+  </footer>
+
+  <!-- Modal editorial de receta -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <article class="recipe-modal" id="recipe-modal">
+      <div class="modal-topbar">
+        <span id="modal-topbar-season" class="category-tag"></span>
+        <div class="modal-topbar-actions">
+          <button type="button" class="icon-btn" id="modal-fav-btn">♥ Guardar</button>
+          <button type="button" class="icon-btn" id="modal-print-btn">Imprimir</button>
+          <button type="button" class="icon-btn close-btn" id="modal-close-btn" aria-label="Cerrar receta">Cerrar ×</button>
+        </div>
+      </div>
+      <div class="modal-content" id="modal-content"></div>
+    </article>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
